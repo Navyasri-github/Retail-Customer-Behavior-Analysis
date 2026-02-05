@@ -30,3 +30,9 @@ Geographic and categorical visualizations
 Provided actionable insights through data visualization and SQL‑based summaries.
 Enhanced understanding of business trends and performance.
 
+## Tech Stack
+- Python (ETL, APIs)
+- SQL (Postgres, MySQL)
+- Power BI (Dashboards & Reporting)
+- Jupyter Notebook (Data Analysis)
+
